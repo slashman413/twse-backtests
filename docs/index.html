@@ -5,13 +5,17 @@
          crossorigin="anonymous"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>台股回測儀表板 · TWSE Backtest</title>
-<meta name="description" content="大飆股 DNA 台股量化策略 2004–2026 年度回測儀表板：逐年報酬、訊號股 K 線與技術指標。免費。">
+<title>免費台股回測工具｜2004–2026 全市場策略回測儀表板 · TWSE Backtest</title>
+<meta name="description" content="免費台股回測工具：不用註冊、不用寫程式，直接查看 2004–2026 約 1,200 檔上市股票與 ETF、7,300+ 筆模擬交易的逐年策略回測、訊號股 K 線與 MACD/ADX 指標。回測規則與 Python 原始碼全部開源。">
+<link rel="canonical" href="https://slashmantools.us/twse-backtests/">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://slashmantools.us/twse-backtests/">
+<link rel="alternate" hreflang="x-default" href="https://slashmantools.us/twse-backtests/">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="zh_TW" />
 <meta property="og:url" content="https://slashmantools.us/twse-backtests/" />
-<meta property="og:title" content="台股量化回測儀表板 — 大飆股 DNA" />
-<meta property="og:description" content="2004–2026 全市場逐年回測、訊號股 K 線與技術指標。免費。" />
+<meta property="og:title" content="免費台股回測工具 — 2004–2026 全市場策略回測儀表板" />
+<meta property="og:description" content="不用註冊、不用寫程式：2004–2026 全市場逐年策略回測、訊號股 K 線與技術指標，規則與原始碼開源。" />
 <meta property="og:image" content="https://slashmantools.us/twse-backtests/og.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://slashmantools.us/twse-backtests/og.png" />
@@ -213,10 +217,116 @@
   gtag('js', new Date());
   gtag('config', 'G-MY95FHB8JG');
 </script>
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "免費台股回測工具 · TWSE Backtest",
+  "alternateName": "Taiwan Stock Backtest Dashboard",
+  "url": "https://slashmantools.us/twse-backtests/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Web browser",
+  "inLanguage": "zh-TW",
+  "isAccessibleForFree": true,
+  "description": "台股全市場策略回測儀表板：2004–2026 逐年回測、7,300+ 筆模擬交易明細、訊號股 K 線與 MACD/ADX/W%R 指標，免費且開源。",
+  "offers": {
+   "@type": "Offer",
+   "price": "0",
+   "priceCurrency": "TWD"
+  },
+  "codeRepository": "https://github.com/slashman413/twse-backtests",
+  "dateModified": "2026-12-23",
+  "author": {
+   "@type": "Organization",
+   "name": "slashmantools",
+   "url": "https://slashmantools.us/"
+  },
+  "sameAs": [
+   "https://github.com/slashman413/twse-backtests"
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "有免費的台股回測工具嗎？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "有。本頁完全免費、不需註冊，可直接查看 2004–2026 每一年的策略回測結果與每一筆模擬交易；回測引擎是開源 Python，也可以從 GitHub 下載後自己重跑或改規則。"
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "不會寫程式可以做台股回測嗎？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "可以。本頁的年度摘要、交易明細與 K 線圖都在瀏覽器裡直接操作；想改策略參數（停損、量能門檻等）才需要動 Python 程式碼。"
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "這個回測有算手續費和證交稅嗎？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "目前沒有。引擎以收盤價成交、未扣手續費（0.1425%）與證交稅（賣出 0.3%），一次買賣來回約 0.585% 的成本會讓實際報酬低於模擬值，交易越頻繁差距越大。"
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "回測數字可以直接拿來投資嗎？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "不行。現有數據產生於 2026-06-13，早於 2026-07-04 的前視偏誤修正，尚待以新引擎重跑驗證；回測是假設情境，不代表未來績效，也不是投資建議。"
+    }
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "slashmantools",
+    "item": "https://slashmantools.us/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Tools",
+    "item": "https://slashmantools.us/tools/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "免費台股回測工具",
+    "item": "https://slashmantools.us/twse-backtests/"
+   }
+  ]
+ }
+]
+</script>
+<style>
+  .gh-star { display:inline-block; background:#f8fafc; color:#0f172a !important; font-weight:700; padding:8px 16px; border-radius:8px; text-decoration:none; font-size:.9rem; }
+  .gh-star:hover { background:#e2e8f0; }
+  .star-bar { display:flex; flex-wrap:wrap; align-items:center; gap:12px; background:#111827; border:1px solid #334155; border-radius:12px; padding:12px 16px; margin:0 0 18px; font-size:.88rem; color:#cbd5e1; }
+  .guide { max-width:900px; line-height:1.75; font-size:.95rem; }
+  .guide h2 { font-size:1.2rem; color:#e2e8f0; text-transform:none; letter-spacing:0; margin:8px 0 12px; }
+  .guide h3 { font-size:1rem; margin:18px 0 8px; color:#e2e8f0; }
+  .guide p, .guide li { color:#cbd5e1; margin-bottom:8px; }
+  .guide ol, .guide ul { padding-left:22px; }
+  .guide table { margin:8px 0 12px; } .guide th, .guide td { text-align:left !important; white-space:normal; }
+  .guide a { color:#818cf8; }
+</style>
 </head>
 <body>
-<h1>📈 台股量化回測儀表板</h1>
-<p class="subtitle">大飆股 DNA 策略 · 2004–2026 年度回測 · 各年獨立起始資金 100 萬</p>
+<h1>📈 免費台股回測工具 — 2004–2026 全市場策略回測儀表板</h1>
+<p class="subtitle">不用註冊、不用寫程式 · 大飆股 DNA 策略 · 上市約 1,200 檔 · 各年獨立起始資金 100 萬 · <a href="#guide" style="color:#818cf8">怎麼用？回測方法說明 ↓</a></p>
+<div class="star-bar"><span>🔓 回測引擎 100% 開源（Python）。覺得有用？給 repo 一顆星，讓更多台股投資人找到它：</span><a href="https://github.com/slashman413/twse-backtests" target="_blank" rel="noopener" class="gh-star" onclick="try{gtag('event','github_star_click',{location:'top'})}catch(e){}">⭐ 在 GitHub 給個 Star · Star on GitHub</a></div>
 
 <!-- Integrity notice: the published dataset predates a lookahead-bias fix and must
      not be relied on until the backtest is re-run with the corrected engine. -->
@@ -868,6 +978,50 @@ async function openChartModal(ticker, name, sigInfo) {
 
 load();
 </script>
+<section id="guide" class="card guide">
+  <h2>免費台股回測工具怎麼用？3 步驟看懂一個策略</h2>
+  <ol>
+    <li><strong>先看「年度報酬率走勢」</strong>：每一年都以 100 萬獨立起跑，可以看出策略在多頭（2009、2020）與空頭（2008、2022）年份的差異，而不是只看一條被長期複利放大的曲線。</li>
+    <li><strong>點選年份看交易明細</strong>：每一筆模擬交易都列出代號、進出場日期、價格與損益，可以檢查策略是不是只靠少數幾檔大賺撐起整體績效。</li>
+    <li><strong>點個股看 K 線與指標</strong>：K 線上標出進出場點，並同步顯示 MACD、ADX/DMI、威廉指標，確認訊號出現時的技術型態。</li>
+  </ol>
+
+  <h3>回測方法與規則（直接取自原始碼）</h3>
+  <table>
+    <tr><th>項目</th><th>設定</th></tr>
+    <tr><td>資料範圍</td><td>2004–2026 TWSE 上市股票與 ETF 日線（每年最多約 1,200 檔），還原權值；排除 6 碼權證；23 年、7,300+ 筆模擬交易</td></tr>
+    <tr><td>資金</td><td>每年獨立起始 100 萬，每檔固定 5 萬，每天最多新買 5 檔</td></tr>
+    <tr><td>大盤濾網</td><td>以 0050 判斷多頭／警戒／空頭／崩盤（ADX &gt; 20 為多頭；20 日波動率 &gt; 25% 暫停進場；崩盤訊號全部出清）</td></tr>
+    <tr><td>選股條件</td><td>MACD(12/26/9) 與 ADX(14) 趨勢確認、突破日量 ≥ 20 日均量 1.2 倍、20 日均量 ≥ 300 張、ATR 比率 ≥ 1.0</td></tr>
+    <tr><td>出場</td><td>硬停損：多頭 −10%、警戒／空頭 −7%；另有月 RSI 出場規則</td></tr>
+    <tr><td>交易成本</td><td><strong>未計入</strong>。台股實際成本：手續費 0.1425%（買賣各一次，券商常有折扣、低消 20 元）＋ 證交稅 0.3%（僅賣出），一次來回約 0.585%</td></tr>
+  </table>
+  <p>完整九步邏輯見 <a href="strategy.html">策略說明頁</a>；指標與訊號都有單元測試，程式碼在 <a href="https://github.com/slashman413/twse-backtests" target="_blank" rel="noopener">GitHub</a>。</p>
+
+  <h3>自己做台股回測，最常踩的 4 個坑</h3>
+  <ul>
+    <li><strong>前視偏誤</strong>：用到當天收盤後才知道的資料下單。本專案在 2026-07-04 修正過一次，因此舊數據標示為「重新驗證中」。</li>
+    <li><strong>忽略成本</strong>：每年換手 20 次，光手續費與證交稅就吃掉約 11.7% 的資金。</li>
+    <li><strong>倖存者偏差</strong>：只用現在還在上市的股票回測，會漏掉下市股，高估報酬。</li>
+    <li><strong>過度擬合</strong>：參數調到歷史曲線最漂亮，換一段期間就失效；逐年獨立回測可以幫你看出這件事。</li>
+  </ul>
+
+  <h3>和其他免費回測工具差在哪？</h3>
+  <table>
+    <tr><th>類型</th><th>適合</th><th>本工具</th></tr>
+    <tr><td>免寫程式的選股回測網站</td><td>快速試條件</td><td>規則固定，但每一筆交易與 K 線都公開可查</td></tr>
+    <tr><td>ETF／投資組合回測（Portfolio Visualizer 類）</td><td>資產配置、定期定額</td><td>主攻個股動能策略，不是配置工具</td></tr>
+    <tr><td>Python 回測框架</td><td>自己寫策略</td><td>提供完整台股資料流程與策略範例，可直接 fork 修改</td></tr>
+  </table>
+
+  <h3>常見問題</h3>
+  <p><strong>Q：有免費的台股回測工具嗎？</strong><br>A：有。本頁完全免費、不需註冊，可直接查看 2004–2026 每一年的策略回測結果與每一筆模擬交易；回測引擎是開源 Python，也可以從 GitHub 下載後自己重跑或改規則。</p><p><strong>Q：不會寫程式可以做台股回測嗎？</strong><br>A：可以。本頁的年度摘要、交易明細與 K 線圖都在瀏覽器裡直接操作；想改策略參數（停損、量能門檻等）才需要動 Python 程式碼。</p><p><strong>Q：這個回測有算手續費和證交稅嗎？</strong><br>A：目前沒有。引擎以收盤價成交、未扣手續費（0.1425%）與證交稅（賣出 0.3%），一次買賣來回約 0.585% 的成本會讓實際報酬低於模擬值，交易越頻繁差距越大。</p><p><strong>Q：回測數字可以直接拿來投資嗎？</strong><br>A：不行。現有數據產生於 2026-06-13，早於 2026-07-04 的前視偏誤修正，尚待以新引擎重跑驗證；回測是假設情境，不代表未來績效，也不是投資建議。</p>
+
+  <h3 lang="en">English summary</h3>
+  <p lang="en">A free, no-signup Taiwan stock (TWSE) backtest dashboard: yearly backtests 2004–2026 across up to ~1,200 TWSE-listed stocks and ETFs, 7,300+ simulated trades with entry/exit charts and MACD/ADX/W%R indicators. The engine is open-source Python. Note that the current dataset predates a lookahead-bias fix and does not model fees or tax.</p>
+
+  <div class="star-bar" style="margin-top:16px"><span>⭐ 這個開源專案對你有幫助嗎？Star 是我們繼續維護台股資料與回測引擎的動力。</span><a href="https://github.com/slashman413/twse-backtests" target="_blank" rel="noopener" class="gh-star" onclick="try{gtag('event','github_star_click',{location:'guide'})}catch(e){}">⭐ 在 GitHub 給個 Star · Star on GitHub</a></div>
+</section>
 <footer style="text-align:center;padding:16px;font-size:12px;color:#94a3b8"><div class="reco-widget" data-cat="finance"></div><script src="https://slashmantools.us/reco-widget.js" defer></script><a href="https://ko-fi.com/ytstories0413" target="_blank" rel="noopener" onclick="try{gtag('event','kofi_click')}catch(e){}" style="color:#ff5e5b;text-decoration:none">☕ Ko-fi 抖內</a> · <a href="https://slashmantools.us/terms.html" style="color:#94a3b8;text-decoration:none">服務說明</a> · <a href="./privacy.html" style="color:#94a3b8;text-decoration:none">隱私權政策</a></footer>
 <div id="vc-sm" style="text-align:center;font-size:11px;color:#888;margin:14px 0;opacity:.85;font-family:sans-serif"></div><script>fetch("https://abacus.jasoncameron.dev/hit/sm413-backtest/views").then(function(r){return r.json()}).then(function(d){var e=document.getElementById("vc-sm");if(e)e.textContent="\u{1F441} "+Number(d.value).toLocaleString()+" 次瀏覽 · views";}).catch(function(){});</script><div style="text-align:center;padding:16px;font-size:12px;font-family:sans-serif;background:#0a0a0f"><a href="https://slashmantools.us/" style="color:#8888c0;text-decoration:none">← AI工具人 首頁</a> &nbsp;·&nbsp; <a href="https://slashmantools.us/tools/" style="color:#8888c0;text-decoration:none">🧰 More free tools</a></div>  <script src="https://slashmantools.us/kofi-widget.js" defer></script>
 </body>
